@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Gemimah's Page</title>
+</head>
+
+<body>
+    <nav
+        style="background-color: #333;  padding: 15px; color: white; display: flex; justify-content: space-between; align-items: center; width: 100%; position: absolute; top: 0; left: 0;">
+        <span style="font-weight: bold; margin-left: 20px;">Gemimah's Tech Dashboard</span>
+        <div id="status-indicator"
+            style="background: #28a745; padding: 5px 10px; border-radius: 20px; font-size: 0.8em; margin-right: 20px;">
+            Network: Online
+        </div>
+    </nav>
+
+    <h1 style="margin-top: 70px;">Gemimah's Web App</h1>
+    <img src="C:\Users\hp\Desktop\MyFirstApp\artificial-intelligence-fundamentals.png" alt="Profile" style="width: 150px; height: 150px;border-radius: 50%; margin-top: 20px; ">
+
+    <p>I am starting my journey today!</p>
+    <button onclick="alert('Success!')">Click Me!</button>
+    <div
+        style="background: white; padding: 20px; border-radius: 10px; display: inline-block; margin-top: 20px; color: black;">
+        <h3>My IT & Networking Skills</h3>
+        <ul style="text-align: left;">
+            <li>HTML & Web Logic</li>
+            <li>Network Troubleshooting</li>
+            <li>VS Code Environments</li>
+        </ul>
+
+        </ul>
+    </div>
+    <div id="blue-contact-box"
+        style="margin: 40px auto; background-color: #ffffff; padding: 30px; border: 3px solid blue; border-radius: 15px; width: 350px; color: #333; text-align: center;">
+        <h3 style="color: blue;">Contact Gemimah</h3>
+        <input type="text" id="userName" placeholder="Enter your name here"
+            style="width: 100%; padding: 10px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 5px;">
+        <button onclick="sendContact()"
+            style="width: 100%; margin-top: 20px; background-color: blue; color: white; border: none; padding: 15px; font-size: 16px; font-weight: bold; border-radius: 5px; cursor: pointer;">
+            SEND MESSAGE NOW
+        </button>
+    </div>
+
+    <script>
+        // This function must be named EXACTLY sendContact
+        function sendContact() {
+            // This finds the input box where you typed your name
+            var nameValue = document.getElementById('userName').value;
+
+            if (nameValue === "") {
+                alert("Please type your name first!");
+            } else {
+                alert("Success! Hello " + nameValue + ", your button is now working!");
+            }
+        }
+
+        // This keeps your Online/Offline status working too
+        window.addEventListener('online', () => {
+            document.getElementById('status-indicator').textContent = "Network: Online";
+            document.getElementById('status-indicator').style.backgroundColor = "#28a745";
+        });
+        function sendContact() {
+    var name = document.getElementById('userName').value;
+    if (name == "") {
+    alert("Please enter your name first!");
+    } else {
+    alert("Hello " + name + "! Your message has been simulated.");
+    }
+    }
+    </script>
+    < </body>
+        <hr style="margin-top: 40px; border: 0; border-top: 1px solid #ccc;">
+        <footer style="font-size: 0.8em; color: gray; margin-bottom: 20px;">
+            Contact: gemimah@email.com | 2026 Portfolio
+        </footer>
+        <footer style="font-size: 0.8em; color: gray; margin-bottom: 20px;">
+            Contact: <a href="https://www.google.com" target="_blank"
+                style="color: #007bff; text-decoration: none;">Visit Google</a> | 2026 Portfolio
+        </footer>
+
+</html>
